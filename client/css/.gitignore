@@ -1,0 +1,15 @@
+# Dependencies
+server/node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+
+# VS Code settings
+.vscode/
