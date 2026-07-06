@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <link rel="icon" type="image/png" href="favicon.png">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Journey for Numa</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
 
-    <!-- Stars -->
     <div id="stars"></div>
 
-    <!-- Main Content -->
     <main class="container">
 
-        <p id="line1" class="hidden"></p>
+        <p id="storyText"></p>
 
-        <p id="line2" class="hidden"></p>
+        <h1 id="name">NUMA</h1>
 
-        <h1 id="name" class="hidden">
-            NUMA
-        </h1>
-
-        <button id="startBtn" class="hidden">
+        <button id="startBtn">
             Begin the Journey →
         </button>
 
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="js/home.js"></script>
+    <script src="js/music.js"></script>
 
 </body>
+
 </html>

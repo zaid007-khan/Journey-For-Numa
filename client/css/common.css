@@ -1,0 +1,40 @@
+/* Common styles shared across all pages */
+
+.container{
+
+    position:relative;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    padding:40px;
+
+    text-align:center;
+
+    z-index:5;
+
+}
+
+#stars{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+.hidden{
+
+    display:none;
+
+}

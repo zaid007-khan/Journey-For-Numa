@@ -1,0 +1,29 @@
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(.8);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.5);
+    }
+
+}
+
+@keyframes floatBackground{
+
+    0%{
+        background-position:0% 0%;
+    }
+
+    50%{
+        background-position:2% 1%;
+    }
+
+    100%{
+        background-position:0% 0%;
+    }
+
+}

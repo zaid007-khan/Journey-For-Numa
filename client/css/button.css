@@ -1,0 +1,84 @@
+button{
+
+    margin-top:40px;
+
+    padding:16px 42px;
+
+    border:none;
+
+    border-radius:60px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    transition:all .35s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    background:rgba(255,255,255,.14);
+
+    box-shadow:
+        0 0 25px rgba(255,255,255,.18),
+        0 0 50px rgba(173,216,255,.12);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+button::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:60px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+
+    transform:translateX(-120%);
+
+    transition:.8s;
+
+}
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+button:hover::before{
+
+    transform:translateX(120%);
+
+}

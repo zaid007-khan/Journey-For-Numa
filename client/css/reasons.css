@@ -1,0 +1,83 @@
+.reasons-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px 20px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.reasons-card{
+
+    width:90%;
+
+    max-width:900px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:60px;
+
+    box-shadow:0 0 40px rgba(0,0,0,.45);
+
+}
+
+.reasons-title{
+
+    text-align:center;
+
+    font-family:"Cinzel",serif;
+
+    font-size:2.5rem;
+
+    color:white;
+
+    margin-bottom:40px;
+
+}
+
+.reasons-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.reason{
+
+    opacity:0;
+
+    color:white;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+}
+
+#continueBtn{
+
+    display:block;
+
+    margin:50px auto 0;
+
+    opacity:0;
+
+}

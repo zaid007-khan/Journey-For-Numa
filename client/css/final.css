@@ -1,0 +1,300 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at top,#1d2552 0%,#0a1025 60%,#04050b 100%);
+
+}
+
+/* ===========================
+   STARS
+=========================== */
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:0;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    animation:twinkle linear infinite;
+
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+
+        transform:scale(.8);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.7);
+
+    }
+
+}
+
+/* ===========================
+   MAIN
+=========================== */
+
+.final-page{
+
+    position:relative;
+
+    z-index:2;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:80px 20px;
+
+}
+
+.final-card{
+
+    width:100%;
+
+    max-width:900px;
+
+    text-align:center;
+
+}
+
+/* ===========================
+   STORY
+=========================== */
+
+.line{
+
+    opacity:0;
+
+    margin:34px 0;
+
+    font-family:"Cinzel",serif;
+
+    font-size:2.2rem;
+
+    line-height:1.5;
+
+    color:white;
+
+}
+
+/* ===========================
+   BIRTHDAY
+=========================== */
+
+.birthday-wrapper{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:90px;
+
+    margin-bottom:35px;
+
+}
+
+/* Heart */
+
+.heart-glow{
+
+    position:absolute;
+
+    font-size:11rem;
+
+    opacity:.12;
+
+    filter:blur(8px);
+
+    z-index:-1;
+
+}
+
+/* Title */
+
+#birthdayTitle{
+
+    opacity:0;
+
+    font-family:"Cinzel",serif;
+
+    font-size:4.4rem;
+
+    line-height:1.25;
+
+    color:#FFD166;
+
+    text-shadow:
+
+    0 0 18px rgba(255,209,102,.7),
+
+    0 0 40px rgba(255,209,102,.45),
+
+    0 0 80px rgba(255,209,102,.25);
+
+}
+
+#birthdayTitle span{
+
+    display:inline-block;
+
+    margin-top:12px;
+
+}
+
+/* ===========================
+   SIGNATURE
+=========================== */
+
+.signature{
+
+    opacity:0;
+
+    margin-top:45px;
+
+    font-size:1.35rem;
+
+    color:#dddddd;
+
+    line-height:2;
+
+}
+
+/* ===========================
+   PARTICLES
+=========================== */
+
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:1;
+
+}
+
+.particle{
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:#FFD166;
+
+    box-shadow:
+
+    0 0 10px #FFD166,
+
+    0 0 20px #FFD166;
+
+}
+
+/* ===========================
+   CONFETTI
+=========================== */
+
+#confettiCanvas{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:999;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.line{
+
+    font-size:1.5rem;
+
+}
+
+#birthdayTitle{
+
+    font-size:2.8rem;
+
+}
+
+.heart-glow{
+
+    font-size:8rem;
+
+}
+
+.signature{
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+}
+
+}
